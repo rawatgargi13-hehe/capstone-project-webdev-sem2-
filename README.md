@@ -17,21 +17,6 @@ A fun productivity app built with **React + Vite**. Complete tasks to earn XP an
 - 💾 Data persists in **localStorage**
 - 🎨 Modern dark UI with smooth animations
 
-## 🚀 Getting Started
-
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
-```
 
 ## 📁 Project Structure
 
@@ -49,13 +34,6 @@ src/
     ├── ProgressBar.jsx      # XP progress bar
     └── ProgressBar.css
 ```
-
-## 🌐 Deploy on Vercel
-
-1. Push this repo to GitHub
-2. Go to [vercel.com](https://vercel.com)
-3. Import your GitHub repository
-4. Vercel auto-detects Vite — just click **Deploy**!
 
 ## 🛠️ Tech Stack
 
